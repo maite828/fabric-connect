@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Docker/Postgres data
+postgres_data/
+*.log
+
+# Secrets
+.env
+.env.*
+application-local.properties
+secrets/
